@@ -10,10 +10,12 @@
 </head>
 <body>
     <?php include('componentes/cabecalho.php'); ?>
-    <h1>Bem-Vindo!</h1><br><br><br>
-    <button><a href="telas/cadastrarVeterinario.php">Cadastrar Veterinário</a></button><br><br>
-    <button><a href="telas/ConsultarVeterinario.php">Consultar Veterinário</a></button><br><br>
-    <button><a href="telas/AtualizarVeterinario.php">Atualizar Veterinário</a></button><br><br>
-    <button><a href="telas/ExcluirVeterinario.php">Excluir Veterinário</a></button><br><br>
+    <h1><img src="imagens/header soobin.jpg"></h1><br><br><br>
+    <button><a href="telas/cadastrarVeterinario.php">Bebidas quentes</a></button><br><br>
+    <button><a href="telas/ConsultarVeterinario.php">Bebidas geladas</a></button><br><br>
+    <button><a href="telas/AtualizarVeterinario.php">Salgados</a></button><br><br>
+    <button><a href="telas/ExcluirVeterinario.php">Doces</a></button><br><br>
+    <button><a href="telas/AtualizarVeterinario.php">Brindes e mias!</a></button><br><br>
+    <button><a href="telas/ExcluirVeterinario.php">Contato</a></button><br><br>
 </body>
 </html>

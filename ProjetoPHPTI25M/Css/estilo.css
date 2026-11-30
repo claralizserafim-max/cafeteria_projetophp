@@ -1,3 +1,6 @@
 body{
     background-color: #D1F29B;
+    display: flex;
+    justify-content: center; /* horizontal */
+    height: 100vh;
 }
